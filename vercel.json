@@ -1,3 +1,3 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ':!data/compositions.json'"
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ':!data/compositions.json' ':!data/snippets.json'"
 }

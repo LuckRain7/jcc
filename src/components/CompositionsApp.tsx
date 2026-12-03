@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Composition } from "@/lib/types";
+import { registerRapidClick } from "@/lib/rapidClick";
 import {
   loadLocal,
   saveLocal,
@@ -14,6 +15,7 @@ import {
 } from "@/lib/localStore";
 import { CompositionCard } from "./CompositionCard";
 import { CompositionForm, type CompositionFormValue } from "./CompositionForm";
+import { SnippetsApp } from "./SnippetsApp";
 
 type SyncStatus = "idle" | "syncing" | "synced" | "error";
 
@@ -27,6 +29,8 @@ export function CompositionsApp() {
   const [editing, setEditing] = useState<Composition | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [query, setQuery] = useState("");
+  const [view, setView] = useState<"compositions" | "snippets">("compositions");
+  const titleClicks = useRef<number[]>([]);
 
   // 每次加载：先用本地缓存秒开，再从云端拉取覆盖（远端为准）
   useEffect(() => {
@@ -130,6 +134,17 @@ export function CompositionsApp() {
     }
   }
 
+  function handleTitleClick() {
+    const next = registerRapidClick(titleClicks.current, Date.now());
+    titleClicks.current = next.clicks;
+    if (next.triggered) setView("snippets");
+  }
+
+  // 隐藏页：连点标题进入，点「返回阵容」回来。刷新后默认回到阵容页。
+  if (view === "snippets") {
+    return <SnippetsApp onBack={() => setView("compositions")} />;
+  }
+
   const q = query.trim().toLowerCase();
   const matched = q
     ? items.filter(
@@ -159,7 +174,12 @@ export function CompositionsApp() {
     <main className="mx-auto max-w-2xl p-4 pb-24">
       <div className="sticky top-0 z-10 -mx-4 mb-4 border-b border-neutral-200 bg-white/90 px-4 pb-3 pt-4 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
         <header className="mb-3 flex items-center justify-between gap-2">
-          <h1 className="text-xl font-bold">金铲铲阵容码</h1>
+          <h1
+            onClick={handleTitleClick}
+            className="cursor-default select-none text-xl font-bold"
+          >
+            金铲铲阵容码
+          </h1>
           <div className="flex items-center gap-2">
             <button
               type="button"
