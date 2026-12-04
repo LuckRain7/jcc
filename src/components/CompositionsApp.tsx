@@ -15,6 +15,7 @@ import {
 } from "@/lib/localStore";
 import { CompositionCard } from "./CompositionCard";
 import { CompositionForm, type CompositionFormValue } from "./CompositionForm";
+import { Logo } from "./Logo";
 import { SnippetsApp } from "./SnippetsApp";
 
 type SyncStatus = "idle" | "syncing" | "synced" | "error";
@@ -172,12 +173,13 @@ export function CompositionsApp() {
 
   return (
     <main className="mx-auto max-w-2xl p-4 pb-24">
-      <div className="sticky top-0 z-10 -mx-4 mb-4 border-b border-neutral-200 bg-white/90 px-4 pb-3 pt-4 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
+      <div className="sticky top-0 z-10 -mx-4 mb-4 border-b border-neutral-200 bg-neutral-50/90 px-4 pb-3 pt-4 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
         <header className="mb-3 flex items-center justify-between gap-2">
           <h1
             onClick={handleTitleClick}
-            className="cursor-default select-none text-xl font-bold"
+            className="flex cursor-default select-none items-center gap-2 text-xl font-bold"
           >
+            <Logo className="h-7 w-7 shrink-0 text-neutral-900 dark:text-neutral-100" />
             金铲铲阵容码
           </h1>
           <div className="flex items-center gap-2">

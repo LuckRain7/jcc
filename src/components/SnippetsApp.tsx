@@ -138,7 +138,7 @@ export function SnippetsApp({ onBack }: { onBack: () => void }) {
 
   return (
     <main className="mx-auto max-w-2xl px-4 pb-24">
-      <div className="sticky top-0 z-10 -mx-4 mb-2 border-b border-neutral-200 bg-white/90 px-4 pb-3 pt-4 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
+      <div className="sticky top-0 z-10 -mx-4 mb-2 border-b border-neutral-200 bg-neutral-50/90 px-4 pb-3 pt-4 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
         <header className="flex items-center justify-between gap-2">
           <button
             type="button"
