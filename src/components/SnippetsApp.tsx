@@ -142,13 +142,6 @@ export function SnippetsApp({ onBack }: { onBack: () => void }) {
         <header className="flex items-center justify-between gap-2">
           <button
             type="button"
-            onClick={onBack}
-            className="rounded-lg px-1.5 py-1.5 text-sm font-medium text-neutral-600 active:bg-neutral-100 dark:text-neutral-300 dark:active:bg-neutral-800"
-          >
-            ← 返回阵容
-          </button>
-          <button
-            type="button"
             onClick={handleSync}
             disabled={syncStatus === "syncing" || seedError || loading}
             className={`relative rounded-lg border px-2.5 py-1.5 text-sm font-medium disabled:opacity-50 ${
@@ -161,6 +154,13 @@ export function SnippetsApp({ onBack }: { onBack: () => void }) {
             {dirty && syncStatus === "idle" && (
               <span className="absolute -right-1 -top-1 h-2 w-2 rounded-full bg-red-500" />
             )}
+          </button>
+          <button
+            type="button"
+            onClick={onBack}
+            className="rounded-lg px-1.5 py-1.5 text-sm font-medium text-neutral-600 active:bg-neutral-100 dark:text-neutral-300 dark:active:bg-neutral-800"
+          >
+            ← 返回阵容
           </button>
         </header>
       </div>
