@@ -28,7 +28,7 @@ export function CompositionCard({
 }) {
   const [status, setStatus] = useState<"idle" | "copied" | "fallback">("idle");
   const [menuOpen, setMenuOpen] = useState(false);
-  const { title, author } = parseName(item.name);
+  const { title } = parseName(item.name);
   const pinned = Boolean(item.pinned_at);
 
   async function handleCopy() {
@@ -55,24 +55,20 @@ export function CompositionCard({
         type="button"
         onClick={handleCopy}
         aria-label={`复制 ${title} 阵容码`}
-        className={`flex min-h-[80px] w-full flex-col gap-2 rounded-xl border p-3 text-left transition-colors ${
+        className={`flex min-h-[44px] w-full items-center rounded-xl border py-2.5 pl-3 pr-9 text-left transition-colors ${
           status === "copied"
             ? "border-emerald-300 bg-emerald-50 dark:border-emerald-800/70 dark:bg-emerald-950/40"
             : "border-neutral-200 bg-white active:bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-900 dark:active:bg-neutral-800"
         }`}
       >
-        <span className="line-clamp-2 pr-6 text-sm font-semibold leading-snug break-words">
-          {pinned && <span className="mr-1 text-neutral-400" aria-label="已置顶">📌</span>}
-          {title}
-        </span>
-        {item.note && (
-          <span className="line-clamp-1 text-xs text-neutral-400">{item.note}</span>
-        )}
-        <span className="mt-auto flex items-center justify-between gap-2">
-          <span className="min-w-0 truncate text-xs text-neutral-400">{author ?? "—"}</span>
-          <span className="shrink-0 text-xs font-semibold text-emerald-600">
-            {status === "copied" ? "已复制 ✓" : "复制"}
-          </span>
+        <span className="flex min-w-0 flex-1 items-center gap-1">
+          {pinned && <span className="shrink-0 text-neutral-400" aria-label="已置顶">📌</span>}
+          <span className="min-w-0 truncate text-sm font-semibold">{title}</span>
+          {status === "copied" && (
+            <span className="shrink-0 text-emerald-600" aria-label="已复制">
+              ✅
+            </span>
+          )}
         </span>
       </button>
 
@@ -81,7 +77,7 @@ export function CompositionCard({
         onClick={() => setMenuOpen((v) => !v)}
         aria-label="更多操作"
         aria-expanded={menuOpen}
-        className="absolute right-0.5 top-0.5 rounded-md px-1.5 py-0.5 text-lg leading-none text-neutral-400 active:bg-neutral-100 dark:active:bg-neutral-800"
+        className="absolute right-1 top-1/2 -translate-y-1/2 rounded-md px-1.5 py-0.5 text-lg leading-none text-neutral-400 active:bg-neutral-100 dark:active:bg-neutral-800"
       >
         ⋯
       </button>
@@ -89,7 +85,7 @@ export function CompositionCard({
       {menuOpen && (
         <>
           <div className="fixed inset-0 z-10" onClick={() => setMenuOpen(false)} aria-hidden />
-          <div className="absolute right-1 top-8 z-20 w-24 overflow-hidden rounded-lg border border-neutral-200 bg-white text-sm shadow-lg dark:border-neutral-700 dark:bg-neutral-900">
+          <div className="absolute right-1 top-full z-20 mt-1 w-24 overflow-hidden rounded-lg border border-neutral-200 bg-white text-sm shadow-lg dark:border-neutral-700 dark:bg-neutral-900">
             <button
               type="button"
               onClick={() => {

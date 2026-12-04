@@ -20,11 +20,11 @@ const item = {
 };
 
 describe("CompositionCard", () => {
-  it("标题原样展示，作者【..】拆到单独一栏", () => {
+  it("单行展示完整标题，不再显示作者与备注", () => {
     render(<CompositionCard item={item} onEdit={() => {}} onDelete={() => {}} onTogglePin={() => {}} />);
     expect(screen.getByText("#6暗星卡莎")).toBeInTheDocument();
-    expect(screen.getByText("文姐")).toBeInTheDocument();
-    expect(screen.getByText("三星卡莎核心")).toBeInTheDocument();
+    expect(screen.queryByText("文姐")).not.toBeInTheDocument();
+    expect(screen.queryByText("三星卡莎核心")).not.toBeInTheDocument();
   });
 
   it("用户手动输入的标题原样展示，不吞字", () => {
@@ -49,7 +49,7 @@ describe("CompositionCard", () => {
     render(<CompositionCard item={item} onEdit={() => {}} onDelete={() => {}} onTogglePin={() => {}} />);
     await user.click(screen.getByRole("button", { name: /复制 #6暗星卡莎 阵容码/ }));
     expect(writeText).toHaveBeenCalledWith("TFTSET");
-    expect(await screen.findByText(/已复制/)).toBeInTheDocument();
+    expect(await screen.findByLabelText("已复制")).toBeInTheDocument();
   });
 
   it("剪贴板失败时显示降级文本框", async () => {
