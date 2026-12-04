@@ -55,6 +55,142 @@
       "note": null,
       "created_at": "2026-12-04T06:11:26.673Z",
       "updated_at": "2026-12-04T06:11:26.673Z"
+    },
+    {
+      "id": "903ee462-aa2b-4b0a-b0cf-871215b15f14",
+      "name": "主宰拼多多男枪",
+      "code": "【阵容码】#主宰拼多多男枪【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjU5NTk2ODcz",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "4e04e5bc-29d4-47fc-9155-520fb27d2883",
+      "name": "国风九五",
+      "code": "【阵容码】#国风九五【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjU5NzE5MDE5",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "3ab4bf6c-6d5d-4981-a3cb-9137bf4a9fc2",
+      "name": "编舞阿狸",
+      "code": "【阵容码】#编舞阿狸【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjU5NzcwOTY1",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "8859379a-9727-4091-89c3-9691c81a84f3",
+      "name": "赌低费15KDA",
+      "code": "【阵容码】#赌低费15KDA【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjU5ODk0MDE5",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "d72d5cf3-5284-4847-a225-3a7b32f427af",
+      "name": "爵士泽丽九五",
+      "code": "【阵容码】#爵士泽丽九五【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjU5OTYzNjQz",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "7f309402-7f53-444f-afb8-fe0f3f9527ac",
+      "name": "五天才蚂蚱艾克",
+      "code": "【阵容码】#五天才蚂蚱艾克【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwMDMzOTE4",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "49f4a24d-da0c-4309-b605-6c2d8e602b4f",
+      "name": "四安可EZ",
+      "code": "【阵容码】#四安可EZ【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwMDkyODM1",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "81c6eb01-7d86-44de-9f4e-786e72a2a282",
+      "name": "四花射德莱文",
+      "code": "【阵容码】#四花射德莱文【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwMTM5MzI1",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "0893f745-7ff3-43a9-96cc-eeddc5dcfb14",
+      "name": "六舞者佛爷",
+      "code": "【阵容码】#六舞者佛爷【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwMjAyOTY4",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "648bfe83-d38a-44c8-b04b-4fb754e73f23",
+      "name": "爵士金克丝",
+      "code": "【阵容码】#爵士金克丝【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwMjUzMTQ3",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "143c9723-a3b2-4321-afc2-2e3a177369a3",
+      "name": "摇滚恶薇恩",
+      "code": "【阵容码】#摇滚恶薇恩【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwMjk3NDY5",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "90cf21f6-e832-4197-996d-4d60517b66dd",
+      "name": "古典乐锤石烬",
+      "code": "【阵容码】#古典乐锤石烬【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwMzU1OTU3",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "dc333cfc-d80a-4a5a-8983-2429d41cdeac",
+      "name": "兔牛特战队",
+      "code": "【阵容码】#兔牛特战队【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwNDQ5NzA2",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "59185e52-3189-474d-8255-a4ba35fefea7",
+      "name": "爵士合奏十七",
+      "code": "【阵容码】#爵士合奏十七【文姐】#MjE5OTQ2MzU0MDA4NDk3MTUxNzk2MjYwNDc5Mjgy",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "32b4387a-f5e0-42b4-854d-c3877d2f0a5f",
+      "name": "瑟提专属爆梗重拳",
+      "code": "【阵容码】#瑟提专属爆梗重拳【文姐】#MjE5OTM2MDY2NzU3MzYzMjExNzk2MjU3MzQyMjE3",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "8553ca39-e7cb-4675-8b10-30f7ed5b376d",
+      "name": "凯南专属电光小子",
+      "code": "【阵容码】#凯南专属电光小子【文姐】#MjE5OTM2MDY2NzU3MzYzMjExNzk2MjU3MzE4OTMw",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
+    },
+    {
+      "id": "0b41294e-0051-4a96-9688-37d57f45c701",
+      "name": "鳄鱼专属救生员",
+      "code": "【阵容码】#鳄鱼专属救生员【文姐】#MjE5OTM2MDY2NzU3MzYzMjExNzk2MjU3Mjc4NDEy",
+      "note": null,
+      "created_at": "2026-12-04T06:41:24.509Z",
+      "updated_at": "2026-12-04T06:41:24.509Z"
     }
   ]
 }
