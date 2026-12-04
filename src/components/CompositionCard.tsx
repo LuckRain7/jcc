@@ -3,16 +3,15 @@
 import { useState } from "react";
 import type { Composition } from "@/lib/types";
 
-// 展示用：从阵容名剥离作者【..】、前导 # 与拼音杂字。原始 name 仍作为搜索来源，不受影响。
+// 展示用：把作者标注【..】拆出来单独显示，标题本身原样保留，不删任何字符。
 function parseName(raw: string): { title: string; author: string | null } {
   let s = raw.trim();
   let author: string | null = null;
   const m = s.match(/【([^】]+)】/);
   if (m) {
     author = m[1];
-    s = s.replace(m[0], "");
+    s = s.replace(m[0], "").trim();
   }
-  s = s.replace(/^[a-zA-Z]+/, "").replace(/#/g, "").trim();
   return { title: s || raw, author };
 }
 
